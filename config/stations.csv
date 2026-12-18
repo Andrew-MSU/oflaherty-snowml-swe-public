@@ -1,0 +1,10 @@
+station_id,name,nrcs_name,triplet,lat,lon,elev_m,dem_elev_m,slope_deg,aspect_deg,in_eight,notes
+box_canyon,Box Canyon,Box Canyon,363:MT:SNTL,45.27178,-110.24899,2048.256,2056.0,16.228452352023258,294.80047282446054,true,"AWDB triplet confirmed 2026-12-11. Archived CSV matches 363:MT:SNTL on 2024-01-15 00:00 (WTEQ 2.2 in, SNWD 10 in). Coordinates match the Absaroka site, not the Twin Lakes point in the unrelated masterfile."
+burnt_mountain,Burnt Mountain,Burnt Mtn,981:MT:SNTL,45.24010,-109.45961,1804.416,1809.0,7.615526737982096,54.66758352834654,true,"NRCS longitude -109.46. The thesis Table 1 value -109.25 is not used."
+cole_creek,Cole Creek,Cole Creek,407:MT:SNTL,45.19405,-109.34548,2410.968,2458.0,22.046719962162275,34.50933711658081,false,"Excluded from the eight-station set (thesis Table 1). Included in the nine-station set and in the archived files."
+east_boulder,East Boulder,East Boulder Mine,1105:MT:SNTL,45.50381,-110.08019,1923.288,1963.0,17.312592137608682,281.29389293600275,true,"SNOTEL snow record is missing for much of the pre-2020 period. WY2020-2024 is used here."
+fisher_creek,Fisher Creek,Fisher Creek,480:MT:SNTL,45.06235,-109.94488,2776.728,2752.0,8.11305018863207,177.69924085118873,true,""
+monument_peak,Monument Peak,Monument Peak,635:MT:SNTL,45.21759,-110.23700,2663.952,2639.0,23.37699662484534,218.60824371096354,true,"Nearest station to Box Canyon."
+northeast_entrance,Northeast Entrance,Northeast Entrance,670:MT:SNTL,45.00568,-110.01411,2261.616,2365.0,15.434261976870681,304.06519902928807,true,"NRCS site elevation and the DEM cell differ by about 100 m. The model uses the NRCS elevation."
+placer_basin,Placer Basin,Placer Basin,696:MT:SNTL,45.41905,-110.08844,2679.192,2684.0,4.391182002446898,17.45717817390954,true,""
+white_mill,White Mill,White Mill,862:MT:SNTL,45.04575,-109.90987,2660.904,2692.0,8.012240208773534,223.713013552193,true,"Archived CSV matches AWDB 862:MT:SNTL on 2024-01-01 00:00 (WTEQ 5.8 in)."

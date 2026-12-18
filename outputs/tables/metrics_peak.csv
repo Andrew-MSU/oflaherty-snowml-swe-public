@@ -1,0 +1,145 @@
+target,target_units,station_set,n_stations,feature_set,scheme,scheme_label,validation_class,prospective,row_subset,model,RMSE,MAE,R2,bias_pred_minus_obs,n,mean_prediction_sd,coverage_within_1sd,member_rmse_sd,frac_negative_pred
+swe_mm,mm,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,60.127425263769794,42.9744974907769,0.9316641085787063,17.93308109537763,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,65.6861836335215,46.58225917445763,0.918444790088091,19.784991797366356,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,59.8007411135841,45.344897994975376,0.93240465605722,6.716888019167257,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,61.4923060980928,45.23915624594756,0.9285264735494501,11.782843703674397,45,9.983349795727756,,3.3076918136054263,0.0
+swe_mm,mm,nine,9,raw_hrrr,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Raw HRRR,416.4252900550808,358.38997333333333,-2.2777652263062937,-358.38997333333333,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,146.07290628640763,118.15235910373264,0.5966862857771453,-11.070997070312472,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,154.38097841502844,120.3955380170281,0.5495037007115677,-0.015028396777870512,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,151.34176644238244,120.86755526894657,0.5670664455308778,2.296174082188749,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,140.86847109383874,115.23886787874497,0.6249136569034317,-10.221241997983988,45,47.20477405017794,,4.203604787406865,0.0
+swe_mm,mm,nine,9,raw_hrrr,loso,LOSO,external,False,annual_peak,Raw HRRR,416.4252900550808,358.38997333333333,-2.2777652263062937,-358.38997333333333,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,76.81939479316537,61.313108398437485,0.888456205986667,18.460960937500026,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,77.8543433135827,59.90032657511467,0.8854304146211414,18.112033421238355,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,77.17255071474217,60.150664465518474,0.8874282650819622,4.94978586681594,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,76.56587081867424,60.12032928212128,0.889191238122632,10.153744155774755,45,11.742790424650822,,0.5260986429515073,0.0
+swe_mm,mm,nine,9,raw_hrrr,loyo,LOYO,external,False,annual_peak,Raw HRRR,416.4252900550808,358.38997333333333,-2.2777652263062937,-358.38997333333333,45,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,128.24944542275114,118.46456848144534,0.4997503603120571,118.46456848144534,9,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,134.10069853130997,119.91704197956051,0.45306228351523326,119.91704197956051,9,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,124.79418889384142,105.99634158333845,0.5263423911427132,105.99634158333845,9,,,,
+swe_mm,mm,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,126.07097733948335,112.22433987537543,0.516600683351657,112.22433987537543,9,11.581464280774563,,4.704378851192573,0.0
+swe_mm,mm,nine,9,raw_hrrr,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Raw HRRR,324.1639672526441,274.50804444444447,-2.1959889600946934,-274.50804444444447,9,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,66.47851493952717,52.613842895507815,0.9164654248663044,22.200130249023463,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,68.45064032768838,54.2113702664984,0.9114357029415222,25.753312297079923,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,65.9516508250571,54.87802954381203,0.9177842560013858,7.677247242878699,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,65.93548744820357,53.12812416928964,0.9178245497983115,16.236102994034837,45,11.96860993463126,,1.3173086752926473,0.0
+swe_mm,mm,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,153.87144011116405,130.38886078559023,0.5524725419880868,0.5952701551649574,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,155.6528554853414,121.26872905167745,0.5420502415138151,-6.998036666584739,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,153.47166934923493,122.27846555358245,0.554794948060634,0.6669002675301928,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,145.25950353730858,117.28999747320721,0.6011654613573305,-6.954834600707942,45,47.78298340844756,,1.1612371533406327,0.0
+swe_mm,mm,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,83.1932354186132,65.53595208062065,0.8691783330410993,30.302904635959234,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,78.90611227419336,62.10655650572591,0.8823139620873685,29.60998659240474,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,82.03856284719402,68.09461191879386,0.8727845855167821,8.566810411951003,45,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,78.86209315504209,63.62829830312876,0.8824452317844523,20.42461303198994,45,14.483714242549127,,2.2182928945061993,0.0
+swe_mm,mm,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,139.41786014113765,130.43557339138457,0.40882968508704465,130.43557339138457,9,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,134.5327266117621,123.4497549509735,0.44953250205368445,123.4497549509735,9,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,124.31323495014155,113.85951445074618,0.5299862869767527,113.85951445074618,9,,,,
+swe_mm,mm,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,127.73747666712735,118.2727100534157,0.5037363578778689,118.2727100534157,9,9.896927433477803,,7.707704387842888,0.0
+depth_m,m,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,0.15707646005158266,0.1208334839635425,0.9459725807931276,-0.01610982826603779,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,0.15621615137356615,0.12215341683473445,0.9465627770740952,-0.025639026292567514,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,0.1704285227618152,0.1288377417793866,0.9363971507565934,-0.03913926764611228,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,0.1651877077514296,0.1266151334385602,0.9402486853033563,-0.035997128885287055,45,0.028007399721938584,,0.007968785040361892,0.0
+depth_m,m,nine,9,raw_hrrr,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Raw HRRR,1.0187360478117533,0.8635866666666666,-1.2725600081190245,-0.8635866666666666,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,0.38394770502491443,0.28152799564447667,0.6771980391899315,-0.08937082082450386,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,0.45444319866822863,0.33478252551373805,0.5477784771605976,-0.04526291818724953,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,0.45084890264311045,0.3399292879050461,0.5549036365813128,-0.028622507330840492,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,0.4164478466949298,0.31138634983893704,0.6202364716169144,-0.06667575458894344,45,0.10136285451697447,,0.03970370224273728,0.0
+depth_m,m,nine,9,raw_hrrr,loso,LOSO,external,False,annual_peak,Raw HRRR,1.0187360478117533,0.8635866666666666,-1.2725600081190245,-0.8635866666666666,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,0.2323491676406135,0.18278912526872423,0.8817845460931653,-0.021862196040683277,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,0.2315603938165985,0.1801688866160071,0.8825858141425715,-0.0198981664709691,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,0.2280630608902932,0.17151610817825436,0.8861057209999528,-0.037952308922959005,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,0.2294422044006325,0.17451286308977007,0.8847240725032397,-0.0356193508038408,45,0.030769693848020783,,0.002281235513853967,0.0
+depth_m,m,nine,9,raw_hrrr,loyo,LOYO,external,False,annual_peak,Raw HRRR,1.0187360478117533,0.8635866666666666,-1.2725600081190245,-0.8635866666666666,45,,,,
+depth_m,m,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,0.16908904981766326,0.15597343839009606,0.9249472979427569,0.15597343839009606,9,,,,
+depth_m,m,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,0.15093942211327926,0.1346207435691296,0.9401945543558713,0.1255050110627598,9,,,,
+depth_m,m,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,0.14069622310285046,0.10746773279805995,0.9480362788528672,0.09815034863254862,9,,,,
+depth_m,m,nine,9,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,0.1461655435853393,0.12341425765945334,0.9439177567026604,0.12080791675924381,9,0.03499160808121899,,0.014378715291663928,0.0
+depth_m,m,nine,9,raw_hrrr,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Raw HRRR,0.8644065195908178,0.7031999999999999,-0.9614237634429936,-0.7031999999999999,9,,,,
+depth_m,m,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,0.204307017831369,0.16474384339809417,0.9085973933228828,0.03208309467050769,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,0.19185775468743585,0.15460716494069027,0.9193970889024596,0.02829210938096428,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,0.20867662756394295,0.1636851799890521,0.9046458430126505,-0.01388438591796243,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,0.19845276453151653,0.16079717757859965,0.9137604824135169,0.0064845670198766464,45,0.0391425694817449,,0.008726894511394108,0.0
+depth_m,m,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,0.43301972480675976,0.3543340125320355,0.5894109420198481,-0.010455097990764455,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,0.49454853394837467,0.3641452937091955,0.46443788298315714,-0.003920971088038404,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,0.5010462506230458,0.38173999736570624,0.4502722692446067,-0.009282788318951487,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,0.45757296531282177,0.35593857789345573,0.5415280959555073,-0.018550626288619438,45,0.14465078891920025,,0.037540251488687434,0.0
+depth_m,m,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,0.2531990201029115,0.2025547291851044,0.8596165040857089,0.0507260298273299,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,0.25781467444059375,0.19853934620421826,0.8544516527144632,0.055674041061973475,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,0.2532880661232692,0.2017004023607342,0.8595177454905261,-0.006360747191756635,45,,,,
+depth_m,m,nine,9,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,0.24937330580287295,0.19724136004877085,0.8638267078663312,0.027007585965297856,45,0.04449948372005869,,0.002639519432812791,0.0
+depth_m,m,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,0.3251763150512375,0.2880259493668874,0.7224295844527882,0.2880259493668874,9,,,,
+depth_m,m,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,0.3394892339013788,0.30472677269351206,0.6974568129776814,0.30472677269351206,9,,,,
+depth_m,m,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,0.282318131191676,0.25048346019393974,0.7907753229593437,0.25048346019393974,9,,,,
+depth_m,m,nine,9,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,0.31173665795570177,0.27789836154951386,0.7448996142383408,0.27789836154951386,9,0.03726461195883335,,0.029749561774907153,0.0
+swe_mm,mm,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,63.63620830574516,44.01183546447754,0.9307138173201871,20.53464472961428,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,61.76355635612772,43.27353188643605,0.9347316498764866,19.60558130972229,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,54.985645192238096,41.30494491474984,0.9482706887891167,7.454313800588215,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,59.50154513630394,42.480809948575185,0.9394248452547368,13.77982887590997,40,11.06188804666174,,4.551174706431198,0.0
+swe_mm,mm,eight,8,raw_hrrr,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Raw HRRR,419.57875080104117,355.70784249999997,-2.0120696923413783,-355.70784249999997,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,169.29946877262714,137.81351472473142,0.5096013841060587,-9.253780715942359,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,127.06044158009429,91.51613532724413,0.723777681877404,-1.5677291745010393,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,133.61049302922734,100.72657405741074,0.6945647352432781,11.58381943068396,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,134.3967080002165,105.19361913466648,0.6909595646705186,-5.935001643994679,40,56.09127128073512,,22.733021436414173,0.0
+swe_mm,mm,eight,8,raw_hrrr,loso,LOSO,external,False,annual_peak,Raw HRRR,419.57875080104117,355.70784249999997,-2.0120696923413783,-355.70784249999997,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,74.71784264131512,57.66826296997069,0.904481676195253,19.13287127685549,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,74.42892502846983,58.99535877731914,0.9052189450850849,21.245722541068154,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,74.52225234631527,58.1463087129657,0.9049811018682237,6.721215690646575,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,74.26105940277019,58.11653976573666,0.9056459978465963,11.51901536552862,40,11.897135588426615,,0.14744430517236323,0.0
+swe_mm,mm,eight,8,raw_hrrr,loyo,LOYO,external,False,annual_peak,Raw HRRR,419.57875080104117,355.70784249999997,-2.0120696923413783,-355.70784249999997,40,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,121.83328544729932,109.60089500427249,0.5947813664505195,109.60089500427249,8,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,119.5019639139055,108.62386421775062,0.6101409850085986,108.62386421775062,8,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,117.21806342774416,96.11299658691416,0.6249004180540002,96.11299658691416,8,,,,
+swe_mm,mm,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,117.17841757116878,103.06714405627027,0.6251541098299992,103.06714405627027,8,11.728333503792324,,2.307651613384646,0.0
+swe_mm,mm,eight,8,raw_hrrr,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Raw HRRR,335.8645730291656,282.81061249999993,-2.079540285664273,-282.81061249999993,8,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,63.1946508886762,50.58495077514647,0.931672004076117,21.420336181640646,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,62.25468916843948,49.295430504267706,0.9336895182447744,24.48554433284284,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,59.87698356787975,49.02439117339332,0.9386580083704211,10.289724177304302,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,59.267714655177684,48.10973407167236,0.9399000089138512,16.081723651972652,40,9.744075442486139,,1.7099672711255907,0.0
+swe_mm,mm,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,167.54056508640576,136.3050592956543,0.519738252459831,-13.162234466552713,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,130.48898300122798,95.09303359413315,0.7086696452319401,3.141063254332322,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,132.2572121318439,101.15478563013438,0.7007206356277442,18.738279236098695,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,134.36150391240247,104.02656042559718,0.6911214445541892,-1.9147694648430105,40,54.6456791293712,,20.900005442540028,0.0
+swe_mm,mm,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,79.26413188100554,63.56703393554686,0.8925042089505986,29.05049822998049,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,80.0055110050392,63.64047622147508,0.8904839296965544,30.36189679359912,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,78.77243148481601,66.05826988420621,0.8938337329469255,11.112082110494503,40,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,77.02756329614482,62.56915061529885,0.8984849660861967,20.098600319915306,40,13.310137308194967,,0.6207384565123077,0.0
+swe_mm,mm,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,126.18281358259007,119.26558502197268,0.5653317588280933,119.26558502197268,8,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,131.2272288221753,121.25352756683355,0.529883589531946,121.25352756683355,8,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,115.19511027482356,106.45773802560726,0.637735660093847,106.45773802560726,8,,,,
+swe_mm,mm,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,120.02447142274035,111.69888239914198,0.6067243114772228,111.69888239914198,8,10.652945006241241,,8.197607112294037,0.0
+depth_m,m,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,0.14822773779009174,0.11313966898202894,0.950457034332645,0.002421370160579728,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,0.1478093748372134,0.11289205319313038,0.9507363031322802,-0.004065347481327827,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,0.16550758898380763,0.12543356044577464,0.938232665063801,-0.03578408445525855,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,0.1518009485519927,0.11688973930318061,0.9480396569594546,-0.020837219041544165,40,0.03324022105213734,,0.010099464249949215,0.0
+depth_m,m,eight,8,raw_hrrr,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Raw HRRR,1.022223438882126,0.8611249999999998,-1.3562138722328072,-0.8611249999999998,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,0.401093614861139,0.300452357943058,0.6372440574126388,-0.09474056361913677,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,0.3113204675877294,0.21589801033149328,0.7814562519065162,-0.04087236458007569,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,0.3514245308756628,0.25046199110685874,0.7215243755526375,-0.036662399325470024,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,0.3337780973175113,0.250313673338811,0.7487889676306092,-0.0690754499739757,40,0.11834852212677656,,0.04497142012347423,0.0
+depth_m,m,eight,8,raw_hrrr,loso,LOSO,external,False,annual_peak,Raw HRRR,1.022223438882126,0.8611249999999998,-1.3562138722328072,-0.8611249999999998,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,0.2387150925890377,0.1868855570101738,0.871506016046395,-0.0032977104067801995,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,0.23463918611582968,0.17993488993828172,0.875856459779979,-0.010426942784473736,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,0.23055833237927725,0.1758204395331584,0.880137126908316,-0.027552130790449547,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,0.23454200713691695,0.17641512179003507,0.8759592699236154,-0.022239348263213832,40,0.03478089490830768,,0.004078380354932665,0.0
+depth_m,m,eight,8,raw_hrrr,loyo,LOYO,external,False,annual_peak,Raw HRRR,1.022223438882126,0.8611249999999998,-1.3562138722328072,-0.8611249999999998,40,,,,
+depth_m,m,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,0.18689007593559157,0.1696817472219468,0.8682564768956705,0.1696817472219468,8,,,,
+depth_m,m,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,0.1652706190149617,0.14556942619638244,0.8969737008313868,0.14394684669007077,8,,,,
+depth_m,m,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,0.15635035882828877,0.12501664652710814,0.9077949820230866,0.10692488161484821,8,,,,
+depth_m,m,eight,8,with_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,0.16348161613860152,0.13838809004204466,0.8991920839173742,0.1352326201673295,8,0.038281921364407404,,0.01570374838658484,0.0
+depth_m,m,eight,8,raw_hrrr,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Raw HRRR,0.9168415675567944,0.7910999999999999,-2.1706286694702666,-0.7910999999999999,8,,,,
+depth_m,m,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,XGBoost,0.19110145150976646,0.14571489780187608,0.9176523878329014,0.053576177370548296,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,LightGBM,0.1925535209860181,0.15249241453190449,0.9163962095914081,0.038683714495028734,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,CatBoost,0.1928699823928369,0.1484858510054615,0.9161211783760046,0.0018941024944626739,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,random_5fold,Random 5-fold,internal_optimistic,False,annual_peak,Ensemble,0.18806986728087813,0.1455014465332841,0.920244347009609,0.022817618612971238,40,0.039258351143721844,,0.0009430760900939524,0.0
+depth_m,m,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,XGBoost,0.4416555712514694,0.35887393910169607,0.5601643114734212,-0.04274521766901011,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,LightGBM,0.3297779959095131,0.2360015273521306,0.7547740713630292,-0.0033826885789863177,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,CatBoost,0.35734410145607726,0.27208041649787806,0.712063796239246,0.006723995276037287,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,loso,LOSO,external,False,annual_peak,Ensemble,0.3506836092024472,0.2727748713413266,0.7226973791552401,-0.023615934546861506,40,0.14629767001012411,,0.05828794326224871,0.0
+depth_m,m,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,XGBoost,0.26345069823201744,0.2088676494026184,0.8434973315708151,0.06483928711414341,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,LightGBM,0.267814204638618,0.20892426989651897,0.8382701235585275,0.0590425716253844,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,CatBoost,0.2588808564018077,0.20503385473373248,0.8488796634160526,0.01516035261733975,40,,,,
+depth_m,m,eight,8,without_hrrr_snow,loyo,LOYO,external,False,annual_peak,Ensemble,0.25850619165274413,0.20461519553394564,0.8493167640388988,0.039724590142619656,40,0.040361821248461896,,0.004467071248474787,0.0
+depth_m,m,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,XGBoost,0.3427107852499223,0.31929873373508455,0.5569912171459117,0.31929873373508455,8,,,,
+depth_m,m,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,LightGBM,0.3333042153173933,0.3108268195659075,0.5809764762162356,0.3108268195659075,8,,,,
+depth_m,m,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,CatBoost,0.313178591360963,0.29033428058321586,0.6300517945289033,0.29033428058321586,8,,,,
+depth_m,m,eight,8,without_hrrr_snow,temporal_wy2024,WY2024 holdout,external,True,annual_peak,Ensemble,0.3243471836852256,0.3025566874408395,0.603195074070676,0.3025566874408395,8,0.030301724253503075,,0.015086830755255213,0.0

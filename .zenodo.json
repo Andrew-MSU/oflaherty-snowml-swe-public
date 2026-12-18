@@ -1,0 +1,25 @@
+{
+  "title": "Station-level SWE and snow-depth ensemble for the Absaroka–Beartooth Wilderness",
+  "upload_type": "software",
+  "description": "<p>Reproducible station-level pipeline that estimates daily and annual-peak snow water equivalent (SWE, mm) and snow depth (m) at nine SNOTEL stations in the Absaroka&ndash;Beartooth Wilderness, Montana, for water years 2020&ndash;2024. An unweighted ensemble of XGBoost, LightGBM and CatBoost is scored with random 5-fold cross-validation (internal) and with leave-one-station-out, leave-one-year-out and a WY2024 temporal holdout (external), against raw HRRR snow fields. Uncertainty is reported as the standard deviation across ensemble members.</p><p>Reproduce with <code>make reproduce</code> (<code>python -m snowml run --all</code>), seed 42. Pinned environment: <code>environment.yml</code> and <code>pyproject.toml</code> (Python 3.12). Inputs: <code>data/raw/</code>; checksums in <code>config/data_manifest.csv</code>. Results: <code>outputs/tables/SUMMARY.md</code>.</p>",
+  "creators": [
+    {
+      "name": "O'Flaherty, Mary K.",
+      "affiliation": "Department of Earth Sciences, Montana State University"
+    },
+    {
+      "name": "Laskowski, Andrew K.",
+      "affiliation": "Department of Earth Sciences, Montana State University"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "snow water equivalent",
+    "snow depth",
+    "SNOTEL",
+    "HRRR",
+    "gradient boosting",
+    "reproducibility"
+  ]
+}

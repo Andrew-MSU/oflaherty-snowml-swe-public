@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+data/interim/*
+data/processed/*
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/maps/**
+catboost_info/
+.DS_Store

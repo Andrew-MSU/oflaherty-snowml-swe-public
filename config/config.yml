@@ -1,0 +1,107 @@
+# Manuscript configuration. Every modeling choice that affects a reported number lives here.
+seed: 42
+
+# Water years used for training and the reported metrics. HRRR station extracts cover this window.
+water_years: [2020, 2021, 2022, 2023, 2024]
+temporal_holdout:
+  train_through: 2023
+  test_year: 2024
+
+# Absaroka–Beartooth AOI used by the Earth Engine scripts and the HRRR download plan.
+aoi:
+  lon_min: -112.0
+  lon_max: -108.5
+  lat_min: 44.5
+  lat_max: 46.0
+
+units:
+  swe_inches_to_mm: 25.4
+  depth_inches_to_m: 0.0254
+  feet_to_m: 0.3048
+  # Full-record gates. A WTEQ column already stored in millimetres would fail the inch gate.
+  max_plausible_swe_inches: 80
+  max_plausible_depth_inches: 250
+  min_plausible_hrrr_weasd_mm: 50
+  max_plausible_hrrr_weasd_mm: 5000
+  min_plausible_hrrr_snod_m: 0.2
+  max_plausible_hrrr_snod_m: 20
+
+# One HRRR analysis day (2019-11-09) has multi-metre SNOD and ~0 WEASD at eight stations.
+# Those depths are not physically consistent with the SWE on the same row.
+hrrr_qc:
+  implausible_snod_min_depth_m: 2.0
+  implausible_snod_max_swe_mm: 20.0
+
+features:
+  meteorology: [TMP2m, TAVG, RH2m, WSPD10]
+  # DSWRF_inst is on the HRRR extract but is not a predictor: the snapshot is local midnight,
+  # so instantaneous shortwave is ~0 (99.9% zeros, max 2 W/m2).
+  excluded:
+    - name: DSWRF_inst
+      reason: "Local-midnight HRRR snapshot; instantaneous downward shortwave is zero on 99.9% of rows."
+  hrrr_snow: [WEASD, SNOD]
+  terrain: [elev_m, slope_deg, aspect_sin, aspect_cos]
+  seasonality: [sin_doy, cos_doy]
+  location: [lat, lon]
+
+# Fixed before any test fold was scored. Not tuned on LOSO, LOYO, or the WY2024 holdout.
+# LightGBM applies subsample only when bagging_freq > 0. CatBoost applies subsample only
+# with bootstrap_type Bernoulli. The archived notebook set subsample without those switches.
+models:
+  n_estimators: 400
+  learning_rate: 0.05
+  max_depth: 6
+  num_leaves: 31
+  subsample: 0.8
+  colsample_bytree: 0.8
+  reg_lambda: 1.0
+  l2_leaf_reg: 3.0
+  n_jobs: 4
+  lightgbm_bagging_freq: 1
+  catboost_bootstrap_type: Bernoulli
+
+validation:
+  random_folds: 5
+  schemes: [random_5fold, loso, loyo, temporal_wy2024]
+
+station_sets:
+  - id: nine
+    label: "Nine stations (Cole Creek included)"
+    exclude: []
+  - id: eight
+    label: "Eight stations (Cole Creek excluded)"
+    exclude: [cole_creek]
+
+# Unrelated site named "Box Canyon" in masterfile (1).R. Used only as a distance check.
+alternate_box_canyon_masterfile:
+  name: "masterfile (1).R Twin Lakes / Box Canyon"
+  lat: 46.14
+  lon: -114.51
+  triplet_comment: "836:MT:SNTL"
+
+figures:
+  primary_station_set: nine
+  dpi: 300
+
+hrrr_download:
+  cycle_hour_utc: 7
+  timezone_note: "07:00 UTC is midnight Mountain Standard Time."
+  variables: [TMP2m, TAVG, RH2m, WEASD, SNOD, WSPD10, DSWRF_inst]
+
+snotel_download:
+  begin: "2003-10-01"
+  end: "2024-09-30"
+  # UpdatedSNOTEL.R keeps hour 0 after parsing timestamps as UTC.
+  # The archived CSVs match those AWDB rows. make reproduce uses the archived CSVs.
+  midnight: utc
+  elements: [WTEQ, SNWD, PREC, TAVG, RHUM, WSPDV, SWINV]
+
+# 30 m map reconstruction. `snowml run` does not read this block.
+maps:
+  historical_years: [2020, 2021, 2022, 2023, 2024]
+  projection_years: [2025, 2026, 2027, 2028, 2029]
+  min_valid_fraction: 0.50
+  min_train_rows: 40
+  gap_fill_max_days: 3
+  dswrf_midnight_max_wm2: 5.0
+  hrrr_spacing_m: 3000.0
